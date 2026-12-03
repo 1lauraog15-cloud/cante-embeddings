@@ -19,6 +19,8 @@ diagnostic probe, included as a core deliverable, that tests whether the embeddi
 capturing cantaor-level style or partially collapsing onto domain and dataset artefacts.
 Findings are documented there and summarised under [Limitations](#limitations) below.
 
+![UMAP projection of the fine-tuned embeddings](data/processed/umap_finetuned.png)
+
 ---
 
 ## Method
@@ -106,14 +108,9 @@ data/
     [embeddings, model weights]         — not included; regenerable from notebooks 03–04
 ```
 
-## Portfolio context
+## Related work
 
-This project is one half of a computational musicology portfolio built for a PhD candidacy
-application. The companion project — **[Flamenco Palos Classifier](<COMPANION_REPO_URL>)** —
-addresses the orthogonal task of style-family classification using classical ML and
-clustering, without deep learning. Together they demonstrate breadth across paradigms: one
-classical, one deep metric learning; one closed-vocabulary classification, one open-ended
-similarity learning.
+[flamenco-classifier](https://github.com/1lauraog15-cloud/flamenco-classifier) classifies flamenco *palos* from audio using features based on flamenco theory.
 
 ## Reproducing this project
 
